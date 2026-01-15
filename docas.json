@@ -1,0 +1,5 @@
+{
+    "name": "snahar/egua-do-erro",
+    "version": "1.0.0",
+    "description": "O Depurador do Norte: Tratamento de exceções com parser de tags Better Comments e respostas HTTP estilizadas."
+}
